@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36429.23 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Plotnikova_Anna_ISP-232_Homework_Lab5_ISPRO", "Plotnikova_Anna_ISP-232_Homework_Lab5_ISPRO\Plotnikova_Anna_ISP-232_Homework_Lab5_ISPRO.csproj", "{E4B299FA-3D4E-45DF-81B7-22D330B7A469}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lobodina_ISRPO_Laba5_HW", "Lobodina_ISRPO_Laba5_HW\Lobodina_ISRPO_Laba5_HW.csproj", "{E4B299FA-3D4E-45DF-81B7-22D330B7A469}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
